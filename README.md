@@ -1,1 +1,1 @@
-# glowing-telegram
+# coolify-deploy
